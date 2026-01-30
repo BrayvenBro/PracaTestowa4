@@ -1,19 +1,14 @@
 @model List<WebApplication1.Controllers.NoteDto>
 
-<h2>Your Notes</h2>
+<h2>Your Resources</h2>
 
-@if (ViewBag.Error != null)
-{
-    <div class="alert alert-danger">@ViewBag.Error</div>
-}
-
-<p><a class="btn btn-primary" asp-action="Create">Create note</a></p>
+<p><a class="btn btn-primary" asp-action="Create">Create Resource</a></p>
 
 <table class="table">
     <thead>
         <tr>
-            <th>Title</th>
-            <th>Content</th>
+            <th>Resource Name</th>
+            <th>Description</th>
             <th></th>
         </tr>
     </thead>
